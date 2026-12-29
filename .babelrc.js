@@ -33,7 +33,6 @@ module.exports = {
     sourceType: "unambiguous",
     plugins: [
         ["@babel/plugin-proposal-decorators", {legacy: true}],
-        "transform-custom-element-classes",
         "@babel/plugin-proposal-class-properties",
         "@babel/plugin-proposal-optional-chaining"
     ]
