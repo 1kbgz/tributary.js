@@ -7,7 +7,6 @@
  *
  */
 import babel from "@rollup/plugin-babel";
-import filesize from "rollup-plugin-filesize";
 import json from "@rollup/plugin-json";
 import sourcemaps from "rollup-plugin-sourcemaps";
 import { terser } from "rollup-plugin-terser";
@@ -38,7 +37,6 @@ export default () => [
       }),
       nodePolyfills(),
       globals(),
-      filesize(),
       json(),
       injectProcessEnv({
         IEX_TOKEN: "",
